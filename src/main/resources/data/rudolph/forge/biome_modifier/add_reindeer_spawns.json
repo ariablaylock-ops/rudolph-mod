@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#rudolph:reindeer_biomes",
+  "spawners": [
+    { "type": "rudolph:rudolph", "weight": 3, "minCount": 1, "maxCount": 1 },
+    { "type": "rudolph:clarice", "weight": 6, "minCount": 1, "maxCount": 3 }
+  ]
+}

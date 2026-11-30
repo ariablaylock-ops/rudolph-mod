@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="rudolph"
+version="1.0.0"
+displayName="Rudolph & Clarice (1964 Reindeer)"
+description='''Tamable, animated, custom-modeled Rudolph and Clarice from the 1964 stop-motion Christmas special.'''
+
+[[dependencies.rudolph]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.rudolph]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
